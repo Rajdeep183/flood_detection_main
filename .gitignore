@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+
+# Data
+data/
+*.tif
+*.tiff
+flood_vector_db/
+
+# API Keys
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
